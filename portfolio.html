@@ -1,0 +1,398 @@
+ <!DOCTYPE html>
+<html lang="si">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>කටයුතු - සුභ අලුයම</title>
+        <script src=" https://cdn.tailwindcss.com "></script>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+            rel="stylesheet">
+        <style>
+            body {
+                font-family: 'Poppins', sans-serif;
+                background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+                color: #e2e8f0;
+            }
+
+            .hero-gradient {
+                background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+            }
+
+            .project-card {
+                perspective: 1000px;
+            }
+
+            .project-card-inner {
+                transition: transform 0.6s;
+                transform-style: preserve-3d;
+            }
+
+            .project-card:hover .project-card-inner {
+                transform: rotateY(180deg);
+            }
+
+            .project-front,
+            .project-back {
+                position: absolute;
+                width: 100%;
+                backface-visibility: hidden;
+                border-radius: 20px;
+            }
+
+            .project-back {
+                transform: rotateY(180deg);
+                background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+            }
+
+            .nav-link:hover {
+                color: #60a5fa;
+            }
+
+            .btn-primary {
+                background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+                box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
+            }
+
+            .btn-primary:hover {
+                transform: translateY(-2px);
+                box-shadow: 0 6px 20px rgba(59, 130, 246, 0.4);
+            }
+
+            .active {
+                color: #60a5fa;
+                font-weight: 600;
+            }
+
+            .filter-btn.active {
+                background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+                color: white;
+            }
+
+            .glass-card {
+                background: rgba(30, 41, 59, 0.7);
+                backdrop-filter: blur(10px);
+                border: 1px solid rgba(75, 85, 99, 0.3);
+            }
+
+        </style>
+    </head>
+
+    <body class="min-h-screen">
+
+        <!-- Navigation -->
+        <nav class="glass-card z-[100] fixed w-full z-10 top-0 border-b border-gray-700">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between h-16">
+                    <div class="flex items-center">
+                        <span
+                            class="text-2xl font-bold bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">සුභ
+                            අලුයම</span>
+                    </div>
+                    <div class="hidden md:flex items-center space-x-8">
+                        <a href="index.html"
+                            class="nav-link font-medium text-gray-300 hover:text-blue-400 transition-colors">මුල්
+                            පිටුව</a>
+                        <a href="about.html"
+                            class="nav-link font-medium text-gray-300 hover:text-blue-400 transition-colors">අපි ගැන</a>
+                        <a href="services.html"
+                            class="nav-link font-medium text-gray-300 hover:text-blue-400 transition-colors">සේවා</a>
+                        <a href="portfolio.html"
+                            class="nav-link font-medium text-gray-300 hover:text-blue-400 active">කටයුතු</a>
+                        <a href="testimonials.html"
+                            class="nav-link font-medium text-gray-300 hover:text-blue-400 transition-colors">ප්‍රතිචාර</a>
+                        <a href="contact.html"
+                            class="nav-link font-medium text-gray-300 hover:text-blue-400 transition-colors">සම්බන්ධ
+                            වන්න</a>
+                    </div>
+                    <div class="md:hidden flex items-center">
+                        <button id="mobile-menu-button" class="text-gray-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4 6h16M4 12h16M4 18h16" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Portfolio Section -->
+        <section class="pt-24 z-10 pb-20 min-h-screen">
+            <!-- Background -->
+            <div class="absolute inset-0 z-0">
+                <img src=" https://images.unsplash.com/photo-1581276879432-15e50529f34b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80"
+                    alt="Creative Work" class="w-full h-full object-cover opacity-20">
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold text-white mb-4">අපගේ කටයුතු</h2>
+                    <div class="w-24 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mx-auto"></div>
+                    <p class="mt-4 text-xl text-gray-300 max-w-3xl mx-auto">අපි අපගේ පාරිභෝගිකයින් සඳහා සාර්ථක වෙබ් අඩවි
+                        සහ යෙදුම් සෑදූ අත්දැකීම් මෙහි දක්වා ඇත. අපගේ වැඩ බලන්න!</p>
+                </div>
+
+                <div class="flex flex-wrap justify-center gap-4 mb-12">
+                    <button
+                        class="filter-btn active bg-gradient-to-r from-blue-500 to-purple-500 text-white font-semibold py-2 px-6 rounded-full">සියල්ල</button>
+                    <button
+                        class="filter-btn glass-card text-gray-300 font-semibold py-2 px-6 rounded-full hover:bg-white/10 transition-colors border border-gray-600/50">වෙබ්
+                        අඩවි</button>
+                    <button
+                        class="filter-btn glass-card text-gray-300 font-semibold py-2 px-6 rounded-full hover:bg-white/10 transition-colors border border-gray-600/50">ජංගම
+                        යෙදුම්</button>
+                    <button
+                        class="filter-btn glass-card text-gray-300 font-semibold py-2 px-6 rounded-full hover:bg-white/10 transition-colors border border-gray-600/50">E-commerce</button>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Project 1 -->
+                    <div class="project-card">
+                        <div class="project-card-inner">
+                            <div class="project-front">
+                                <div class="glass-card rounded-2xl border border-blue-500/20 overflow-hidden">
+                                    <img src=" https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                        alt="Fashion Website" class="w-full h-64 object-cover">
+                                    <div class="p-6">
+                                        <h3 class="text-xl font-bold text-white mb-2">ෆෑෂන් ගාස්තු</h3>
+                                        <p class="text-gray-400 mb-4">E-commerce වෙළඳ අඩවිය</p>
+                                        <div class="flex justify-between items-center">
+                                            <span class="text-sm text-blue-400 font-semibold">වෙබ් අඩවි</span>
+                                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-gray-400"
+                                                fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                    d="M9 5l7 7-7 7" />
+                                            </svg>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-back p-6 text-white">
+                                <h3 class="text-xl font-bold mb-4">ෆෑෂන් ගාස්තු</h3>
+                                <p class="mb-4">අලංකාර සහ ප්‍රතිචාරශීලී අතුරුමුහුණත සහිත අලෙවිකරණ වෙළඳ අඩවියක්. වාර්ෂික
+                                    ආදායම 20% කින් වැඩි කළේය.</p>
+                                <a href="#"
+                                    class="inline-block bg-white text-blue-600 font-semibold py-2 px-4 rounded-lg">වැඩි
+                                    විස්තර</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card">
+                        <div class="project-card-inner">
+                            <div class="project-front">
+                                <div class="glass-card rounded-2xl border border-purple-500/20 overflow-hidden">
+                                    <img src=" https://images.unsplash.com/photo-1581090700227-1e37b190418e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                        alt="Health App" class="w-full h-64 object-cover">
+                                    <div class="p-6">
+                                        <h3 class="text-xl font-bold text-white mb-2">සෞඛ්‍ය යෙදුම</h3>
+                                        <p class="text-gray-400 mb-4">සෞඛ්‍ය නිරීක්ෂණ යෙදුම</p>
+                                        <div class="flex justify-between items-center">
+                                            <span class="text-sm text-purple-400 font-semibold">ජංගම යෙදුම්</span>
+                                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-gray-400"
+                                                fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                    d="M9 5l7 7-7 7" />
+                                            </svg>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-back p-6 text-white">
+                                <h3 class="text-xl font-bold mb-4">සෞඛ්‍ය යෙදුම</h3>
+                                <p class="mb-4">iOS සහ Android සඳහා සෞඛ්‍ය නිරීක්ෂණ යෙදුමක්. පරිශීලකයින් 50,000+ දැනටමත්
+                                    භාවිතා කරයි.</p>
+                                <a href="#"
+                                    class="inline-block bg-white text-purple-600 font-semibold py-2 px-4 rounded-lg">වැඩි
+                                    විස්තර</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card">
+                        <div class="project-card-inner">
+                            <div class="project-front">
+                                <div class="glass-card rounded-2xl border border-green-500/20 overflow-hidden">
+                                    <img src=" https://images.unsplash.com/photo-1603899122361-e99b4f6fecf5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                        alt="E-commerce Platform" class="w-full h-64 object-cover">
+                                    <div class="p-6">
+                                        <h3 class="text-xl font-bold text-white mb-2">අලෙවිකරණ ගාස්තු</h3>
+                                        <p class="text-gray-400 mb-4">විශාල E-commerce වෙළඳ අඩවිය</p>
+                                        <div class="flex justify-between items-center">
+                                            <span class="text-sm text-green-400 font-semibold">E-commerce</span>
+                                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-gray-400"
+                                                fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                    d="M9 5l7 7-7 7" />
+                                            </svg>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-back p-6 text-white">
+                                <h3 class="text-xl font-bold mb-4">අලෙවිකරණ ගාස්තු</h3>
+                                <p class="mb-4">වාර්ෂික ආදායම $2M+ වන විශාල E-commerce වෙළඳ අඩවියක්. ස්වයංක්‍රීය ඇණවුම්
+                                    කළමනාකරණය සහිතව.</p>
+                                <a href="#"
+                                    class="inline-block bg-white text-green-600 font-semibold py-2 px-4 rounded-lg">වැඩි
+                                    විස්තර</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-card">
+                        <div class="project-card-inner">
+                            <div class="project-front">
+                                <div class="glass-card rounded-2xl border border-yellow-500/20 overflow-hidden">
+                                    <img src=" https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                        alt="Education Website" class="w-full h-64 object-cover">
+                                    <div class="p-6">
+                                        <h3 class="text-xl font-bold text-white mb-2">ශිෂ්‍යත්ව වෙළඳ අඩවිය</h3>
+                                        <p class="text-gray-400 mb-4">අධ්‍යාපනික වෙළඳ අඩවිය</p>
+                                        <div class="flex justify-between items-center">
+                                            <span class="text-sm text-yellow-400 font-semibold">වෙබ් අඩවි</span>
+                                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-gray-400"
+                                                fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                    d="M9 5l7 7-7 7" />
+                                            </svg>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-back p-6 text-white">
+                                <h3 class="text-xl font-bold mb-4">ශිෂ්‍යත්ව වෙළඳ අඩවිය</h3>
+                                <p class="mb-4">ශිෂ්‍යත්ව වැඩසටහන් සඳහා වෙළඳ අඩවියක්. මාසික පරිශීලකයින් 10,000+ සහ
+                                    පිවිසුම් දර්ශන 50% කින් වැඩි විය.</p>
+                                <a href="#"
+                                    class="inline-block bg-white text-yellow-600 font-semibold py-2 px-4 rounded-lg">වැඩි
+                                    විස්තර</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5 -->
+                    <div class="project-card">
+                        <div class="project-card-inner">
+                            <div class="project-front">
+                                <div class="glass-card rounded-2xl border border-red-500/20 overflow-hidden">
+                                    <img src=" https://images.unsplash.com/photo-1592659762337-423615228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                        alt="Delivery App" class="w-full h-64 object-cover">
+                                    <div class="p-6">
+                                        <h3 class="text-xl font-bold text-white mb-2">රථ බෙහෙත් යෙදුම</h3>
+                                        <p class="text-gray-400 mb-4">රථ බෙහෙත් ඇණවුම් යෙදුම</p>
+                                        <div class="flex justify-between items-center">
+                                            <span class="text-sm text-red-400 font-semibold">ජංගම යෙදුම්</span>
+                                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-gray-400"
+                                                fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                    d="M9 5l7 7-7 7" />
+                                            </svg>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-back p-6 text-white">
+                                <h3 class="text-xl font-bold mb-4">රථ බෙහෙත් යෙදුම</h3>
+                                <p class="mb-4">රථ බෙහෙත් ඇණවුම් කිරීම සඳහා ජංගම යෙදුමක්. පළමු මාසයේම ඇණවුම් 5,000+
+                                    ලැබුණි.</p>
+                                <a href="#"
+                                    class="inline-block bg-white text-red-600 font-semibold py-2 px-4 rounded-lg">වැඩි
+                                    විස්තර</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 6 -->
+                    <div class="project-card">
+                        <div class="project-card-inner">
+                            <div class="project-front">
+                                <div class="glass-card rounded-2xl border border-indigo-500/20 overflow-hidden">
+                                    <img src=" https://images.unsplash.com/photo-1542838132-92c53300491e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                        alt="Food Market" class="w-full h-64 object-cover">
+                                    <div class="p-6">
+                                        <h3 class="text-xl font-bold text-white mb-2">ආහාර භාණ්ඩාගාරය</h3>
+                                        <p class="text-gray-400 mb-4">ආහාර භාණ්ඩාගාර වෙළඳ අඩවිය</p>
+                                        <div class="flex justify-between items-center">
+                                            <span class="text-sm text-indigo-400 font-semibold">E-commerce</span>
+                                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-gray-400"
+                                                fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                    d="M9 5l7 7-7 7" />
+                                            </svg>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-back p-6 text-white">
+                                <h3 class="text-xl font-bold mb-4">ආහාර භාණ්ඩාගාරය</h3>
+                                <p class="mb-4">ස්ථානීය ආහාර භාණ්ඩාගාර සඳහා වෙළඳ අඩවියක්. සේවා ප්‍රදානය කිරීමේ කාලය 40%
+                                    කින් අඩු කළේය.</p>
+                                <a href="#"
+                                    class="inline-block bg-white text-indigo-600 font-semibold py-2 px-4 rounded-lg">වැඩි
+                                    විස්තර</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-16">
+                    <p class="text-gray-300 mb-8">අපි ඔබගේ ව්‍යාපාරය සඳහා විශේෂිත වෙබ් අඩවියක් සෑදීමට සූදානම්. අප හා
+                        සම්බන්ධ වන්න!</p>
+                    <a href="contact.html"
+                        class="btn-primary text-white font-semibold py-3 px-8 rounded-lg text-lg inline-block">ඔබේ
+                        ව්‍යාපාරය සඳහා ඇණවුම් කරන්න</a>
+                </div>
+            </div>
+        </section>
+
+        <script>
+            // Mobile menu toggle
+            document.getElementById('mobile-menu-button').addEventListener('click', function () {
+                const menu = document.createElement('div');
+                menu.id = 'mobile-menu';
+                menu.className = 'md:hidden glass-card z-[100] absolute top-16 left-0 right-0 border-b border-gray-700';
+                menu.innerHTML = `
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="index.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:bg-white/10 hover:text-blue-400">මුල් පිටුව</a>
+                <a href="about.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:bg-white/10 hover:text-blue-400">අපි ගැන</a>
+                <a href="services.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:bg-white/10 hover:text-blue-400">සේවා</a>
+                <a href="portfolio.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:bg-white/10 hover:text-blue-400 active">කටයුතු</a>
+                <a href="testimonials.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:bg-white/10 hover:text-blue-400">ප්‍රතිචාර</a>
+                <a href="contact.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:bg-white/10 hover:text-blue-400">සම්බන්ධ වන්න</a>
+            </div>
+        `;
+
+                const existingMenu = document.getElementById('mobile-menu');
+                if (existingMenu) {
+                    existingMenu.remove();
+                } else {
+                    document.querySelector('nav').appendChild(menu);
+                }
+            });
+
+            // Filter buttons
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function () {
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                });
+            });
+
+            document.addEventListener('click', function (e) {
+                const mobileMenu = document.getElementById('mobile-menu');
+                const menuButton = document.getElementById('mobile-menu-button');
+                if (mobileMenu && !mobileMenu.contains(e.target) && !menuButton.contains(e.target)) {
+                    mobileMenu.remove();
+                }
+            });
+        </script>
+    </body>
+
+</html>

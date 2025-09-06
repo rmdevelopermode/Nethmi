@@ -1,0 +1,307 @@
+ <!DOCTYPE html>
+<html lang="si">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>ප්‍රතිචාර - සුභ අලුයම</title>
+        <script src=" https://cdn.tailwindcss.com "></script>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+            rel="stylesheet">
+        <style>
+            body {
+                font-family: 'Poppins', sans-serif;
+                background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+                color: #e2e8f0;
+            }
+
+            .hero-gradient {
+                background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+            }
+
+            .testimonial-card {
+                transition: all 0.3s ease-out;
+            }
+
+            .testimonial-card:hover {
+                transform: translateY(-8px);
+                box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            }
+
+            .rating {
+                color: #fbbf24;
+            }
+
+            .nav-link:hover {
+                color: #60a5fa;
+            }
+
+            .btn-primary {
+                background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+                box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
+            }
+
+            .btn-primary:hover {
+                transform: translateY(-2px);
+                box-shadow: 0 6px 20px rgba(59, 130, 246, 0.4);
+            }
+
+            .active {
+                color: #60a5fa;
+                font-weight: 600;
+            }
+
+            .quote-mark {
+                opacity: 0.1;
+                font-size: 120px;
+                position: absolute;
+                top: -20px;
+                right: 20px;
+            }
+
+            .glass-card {
+                background: rgba(30, 41, 59, 0.7);
+                backdrop-filter: blur(10px);
+                border: 1px solid rgba(75, 85, 99, 0.3);
+            }
+
+        </style>
+    </head>
+
+    <body class="min-h-screen">
+
+        <!-- Navigation -->
+        <nav class="glass-card fixed z-[100] w-full z-10 top-0 border-b border-gray-700">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between h-16">
+                    <div class="flex items-center">
+                        <span
+                            class="text-2xl font-bold bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">සුභ
+                            අලුයම</span>
+                    </div>
+                    <div class="hidden md:flex items-center space-x-8">
+                        <a href="index.html"
+                            class="nav-link font-medium text-gray-300 hover:text-blue-400 transition-colors">මුල්
+                            පිටුව</a>
+                        <a href="about.html"
+                            class="nav-link font-medium text-gray-300 hover:text-blue-400 transition-colors">අපි ගැන</a>
+                        <a href="services.html"
+                            class="nav-link font-medium text-gray-300 hover:text-blue-400 transition-colors">සේවා</a>
+                        <a href="portfolio.html"
+                            class="nav-link font-medium text-gray-300 hover:text-blue-400 transition-colors">කටයුතු</a>
+                        <a href="testimonials.html"
+                            class="nav-link font-medium text-gray-300 hover:text-blue-400 active">ප්‍රතිචාර</a>
+                        <a href="contact.html"
+                            class="nav-link font-medium text-gray-300 hover:text-blue-400 transition-colors">සම්බන්ධ
+                            වන්න</a>
+                    </div>
+                    <div class="md:hidden flex items-center">
+                        <button id="mobile-menu-button" class="text-gray-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4 6h16M4 12h16M4 18h16" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Testimonials Section -->
+        <section class="pt-24 pb-20 z-10 min-h-screen">
+            <!-- Background -->
+            <div class="absolute inset-0 z-0">
+                <img src=" https://images.unsplash.com/photo-1581487553304-78b1c74de860?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80"
+                    alt="Client Meeting" class="w-full h-full object-cover opacity-20">
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold text-white mb-4">පාරිභෝගික ප්‍රතිචාර</h2>
+                    <div class="w-24 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mx-auto"></div>
+                    <p class="mt-4 text-xl text-gray-300 max-w-3xl mx-auto">අපගේ සේවාවලින් ඔවුන්ගේ ව්‍යාපාරය ඉහළට ගෙන ආ
+                        අපගේ පාරිභෝගිකයින්ගේ සත්‍ය ප්‍රතිචාර මෙහි දක්වා ඇත.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card glass-card rounded-2xl border border-blue-500/20 p-8 relative">
+                        <div class="quote-mark">"</div>
+                        <div class="flex items-center mb-6">
+                            <img src=" https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+                                alt="රවි පෙරේරා" class="w-16 h-16 rounded-full mr-4 object-cover">
+                            <div>
+                                <h4 class="text-xl font-bold text-white">රවි පෙරේරා</h4>
+                                <p class="text-gray-400">ෆෑෂන් ගාස්තු</p>
+                                <div class="rating mt-1">
+                                    <span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-300 leading-relaxed">"අපගේ වෙළඳ අඩවිය සඳහා සුභ අලුයම සමඟ වැඩ කිරීම අතිශය
+                            සතුටක් විය. ඔවුන් අපගේ අවශ්‍යතා තේරුම් ගෙන අපට අවශ්‍ය ආකාරයට වෙළඳ අඩවිය සෑදූහ. අපගේ වාර්ෂික
+                            ආදායම 25% කින් වැඩි විය."</p>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card glass-card rounded-2xl border border-purple-500/20 p-8 relative">
+                        <div class="quote-mark">"</div>
+                        <div class="flex items-center mb-6">
+                            <img src=" https://images.unsplash.com/photo-1494790108788-3a7f698880fc?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+                                alt="සුමන්ති ගුණවර්ධන" class="w-16 h-16 rounded-full mr-4 object-cover">
+                            <div>
+                                <h4 class="text-xl font-bold text-white">සුමන්ති ගුණවර්ධන</h4>
+                                <p class="text-gray-400">සෞඛ්‍ය යෙදුම</p>
+                                <div class="rating mt-1">
+                                    <span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-300 leading-relaxed">"අපගේ සෞඛ්‍ය යෙදුම සඳහා සුභ අලුයම සමඟ වැඩ කිරීම අතිශය
+                            සතුටක් විය. ඔවුන් අපගේ අවශ්‍යතා තේරුම් ගෙන අපට අවශ්‍ය ආකාරයට යෙදුම සෑදූහ. පරිශීලකයින්
+                            50,000+ දැනටමත් භාවිතා කරයි. ඔවුන්ගේ වෘත්තීය ප්‍රවේශය අපට ඉතා ප්‍රයෝජනවත් විය."</p>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card glass-card rounded-2xl border border-green-500/20 p-8 relative">
+                        <div class="quote-mark">"</div>
+                        <div class="flex items-center mb-6">
+                            <img src=" https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+                                alt="අමල් රත්නායක" class="w-16 h-16 rounded-full mr-4 object-cover">
+                            <div>
+                                <h4 class="text-xl font-bold text-white">අමල් රත්නායක</h4>
+                                <p class="text-gray-400">අලෙවිකරණ ගාස්තු</p>
+                                <div class="rating mt-1">
+                                    <span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-300 leading-relaxed">"අපගේ E-commerce වෙළඳ අඩවිය සඳහා සුභ අලුයම සමඟ වැඩ
+                            කිරීම අතිශය සතුටක් විය. ඔවුන් අපගේ අවශ්‍යතා තේරුම් ගෙන අපට අවශ්‍ය ආකාරයට වෙළඳ අඩවිය සෑදූහ.
+                            අපගේ වාර්ෂික ආදායම $2M+ වැඩි විය. ඔවුන්ගේ වෘත්තීය ප්‍රවේශය අපට ඉතා ප්‍රයෝජනවත් විය."</p>
+                    </div>
+
+                    <!-- Testimonial 4 -->
+                    <div class="testimonial-card glass-card rounded-2xl border border-yellow-500/20 p-8 relative">
+                        <div class="quote-mark">"</div>
+                        <div class="flex items-center mb-6">
+                            <img src=" https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+                                alt="නිරෝෂා පෙරේරා" class="w-16 h-16 rounded-full mr-4 object-cover">
+                            <div>
+                                <h4 class="text-xl font-bold text-white">නිරෝෂා පෙරේරා</h4>
+                                <p class="text-gray-400">ශිෂ්‍යත්ව වෙළඳ අඩවිය</p>
+                                <div class="rating mt-1">
+                                    <span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-300 leading-relaxed">"අපගේ අධ්‍යාපනික වෙළඳ අඩවිය සඳහා සුභ අලුයම සමඟ වැඩ
+                            කිරීම අතිශය සතුටක් විය. ඔවුන් අපගේ අවශ්‍යතා තේරුම් ගෙන අපට අවශ්‍ය ආකාරයට වෙළඳ අඩවිය සෑදූහ.
+                            මාසික පරිශීලකයින් 10,000+ සහ පිවිසුම් දර්ශන 50% කින් වැඩි විය. ඔවුන්ගේ වෘත්තීය ප්‍රවේශය අපට
+                            ඉතා ප්‍රයෝජනවත් විය."</p>
+                    </div>
+
+                    <!-- Testimonial 5 -->
+                    <div class="testimonial-card glass-card rounded-2xl border border-red-500/20 p-8 relative">
+                        <div class="quote-mark">"</div>
+                        <div class="flex items-center mb-6">
+                            <img src=" https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+                                alt="කුමාර් ජයවර්ධන" class="w-16 h-16 rounded-full mr-4 object-cover">
+                            <div>
+                                <h4 class="text-xl font-bold text-white">කුමාර් ජයවර්ධන</h4>
+                                <p class="text-gray-400">රථ බෙහෙත් යෙදුම</p>
+                                <div class="rating mt-1">
+                                    <span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-300 leading-relaxed">"අපගේ ජංගම යෙදුම සඳහා සුභ අලුයම සමඟ වැඩ කිරීම අතිශය
+                            සතුටක් විය. ඔවුන් අපගේ අවශ්‍යතා තේරුම් ගෙන අපට අවශ්‍ය ආකාරයට යෙදුම සෑදූහ. පළමු මාසයේම ඇණවුම්
+                            5,000+ ලැබුණි. ඔවුන්ගේ වෘත්තීය ප්‍රවේශය අපට ඉතා ප්‍රයෝජනවත් විය."</p>
+                    </div>
+
+                    <!-- Testimonial 6 -->
+                    <div class="testimonial-card glass-card rounded-2xl border border-indigo-500/20 p-8 relative">
+                        <div class="quote-mark">"</div>
+                        <div class="flex items-center mb-6">
+                            <img src=" https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+                                alt="මධුෂානී ද සිල්වා" class="w-16 h-16 rounded-full mr-4 object-cover">
+                            <div>
+                                <h4 class="text-xl font-bold text-white">මධුෂානී ද සිල්වා</h4>
+                                <p class="text-gray-400">ආහාර භාණ්ඩාගාරය</p>
+                                <div class="rating mt-1">
+                                    <span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-gray-300 leading-relaxed">"අපගේ ආහාර භාණ්ඩාගාර වෙළඳ අඩවිය සඳහා සුභ අලුයම සමඟ වැඩ
+                            කිරීම අතිශය සතුටක් විය. ඔවුන් අපගේ අවශ්‍යතා තේරුම් ගෙන අපට අවශ්‍ය ආකාරයට වෙළඳ අඩවිය සෑදූහ.
+                            සේවා ප්‍රදානය කිරීමේ කාලය 40% කින් අඩු කළේය. ඔවුන්ගේ වෘත්තීය ප්‍රවේශය අපට ඉතා ප්‍රයෝජනවත්
+                            විය."</p>
+                    </div>
+                </div>
+
+                <!-- Success Metrics -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+                    <div class="glass-card rounded-xl p-8 text-center border border-blue-500/20">
+                        <div class="text-4xl font-bold text-blue-400 mb-2">98%</div>
+                        <div class="text-gray-300">ස්ථිර පාරිභෝගිකයින්</div>
+                    </div>
+                    <div class="glass-card rounded-xl p-8 text-center border border-purple-500/20">
+                        <div class="text-4xl font-bold text-purple-400 mb-2">150+</div>
+                        <div class="text-gray-300">සාර්ථක ප්‍රොජෙක්ට්</div>
+                    </div>
+                    <div class="glass-card rounded-xl p-8 text-center border border-green-500/20">
+                        <div class="text-4xl font-bold text-green-400 mb-2">10+</div>
+                        <div class="text-gray-300">වසර අත්දැකීම</div>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-2xl p-12 text-center border border-purple-500/30">
+                    <h3 class="text-3xl font-bold text-white mb-4">ඔබේ ව්‍යාපාරය අප සමඟ ඉහළට ගෙන එන්න</h3>
+                    <p class="text-xl mb-8 text-gray-300">අපගේ පාරිභෝගිකයින්ගේ සාර්ථකත්වය ඔබේ ව්‍යාපාරය සඳහා අවස්ථාවක්
+                        විය හැකිය. අප සමඟ කථා කරන්න.</p>
+                    <a href="contact.html"
+                        class="bg-gradient-to-r from-purple-500 to-pink-500 text-gray-900 font-bold py-3 px-8 rounded-lg text-lg hover:from-purple-600 hover:to-pink-600 transition-all inline-block">අප
+                        හා සම්බන්ධ වන්න</a>
+                </div>
+            </div>
+        </section>
+
+        <script>
+            // Mobile menu toggle
+            document.getElementById('mobile-menu-button').addEventListener('click', function () {
+                const menu = document.createElement('div');
+                menu.id = 'mobile-menu';
+                menu.className = 'md:hidden z-[100] glass-card absolute top-16 left-0 right-0 border-b border-gray-700';
+                menu.innerHTML = `
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="index.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:bg-white/10 hover:text-blue-400">මුල් පිටුව</a>
+                <a href="about.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:bg-white/10 hover:text-blue-400">අපි ගැන</a>
+                <a href="services.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:bg-white/10 hover:text-blue-400">සේවා</a>
+                <a href="portfolio.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:bg-white/10 hover:text-blue-400">කටයුතු</a>
+                <a href="testimonials.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:bg-white/10 hover:text-blue-400 active">ප්‍රතිචාර</a>
+                <a href="contact.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:bg-white/10 hover:text-blue-400">සම්බන්ධ වන්න</a>
+            </div>
+        `;
+
+                const existingMenu = document.getElementById('mobile-menu');
+                if (existingMenu) {
+                    existingMenu.remove();
+                } else {
+                    document.querySelector('nav').appendChild(menu);
+                }
+            });
+
+            document.addEventListener('click', function (e) {
+                const mobileMenu = document.getElementById('mobile-menu');
+                const menuButton = document.getElementById('mobile-menu-button');
+                if (mobileMenu && !mobileMenu.contains(e.target) && !menuButton.contains(e.target)) {
+                    mobileMenu.remove();
+                }
+            });
+        </script>
+    </body>
+
+</html>
